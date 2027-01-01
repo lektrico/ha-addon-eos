@@ -23,7 +23,7 @@ devices:
 options:
   connect_code: ""
   channel: stable
-  api: https://api.deltaeos.com
+  api: https://api.eos.lektri.co
 schema:
   connect_code: password
   channel: list(stable|beta)
